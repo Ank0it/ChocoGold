@@ -1,0 +1,141 @@
+* { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
+
+:root {
+  --primary-color: #3E1F0D; /* King Chocolate */
+  --hover-color: #4B2E2E;   /* Darker Chocolate for hover */
+  --bg-color: #FFF8E7;      /* For light background sections */
+}
+
+body.muted-gold-theme {
+  --primary-color: #C49E4A; /* Muted Gold */
+  --hover-color: #D1AA5F;   /* Slightly lighter gold for hover */
+  --bg-color: #FFF8E7;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: var(--bg-color);
+  transition: background 0.4s ease, color 0.4s ease;
+}
+
+/* Header */
+header {
+  background: linear-gradient(135deg, var(--primary-color), var(--hover-color));
+  color: white;
+  padding: 80px 20px;
+  text-align: center;
+  transition: background 0.4s ease;
+}
+
+header h1 { font-size: 3rem; margin-bottom: 20px; }
+header p { font-size: 1.2rem; margin-bottom: 30px; }
+
+header a {
+  display: inline-block;
+  background: white;
+  color: var(--primary-color);
+  padding: 12px 28px;
+  border-radius: 5px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+header a:hover {
+  background: var(--primary-color);
+  color: white;
+}
+
+/* Sections */
+section {
+  padding: 60px 20px;
+  max-width: 1000px;
+  margin: auto;
+  text-align: center;
+  transition: color 0.4s ease;
+}
+
+section h2 { font-size: 2rem; color: var(--primary-color); margin-bottom: 20px; }
+
+/* Features */
+.features { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-top: 30px; }
+.feature {
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Pricing */
+.pricing { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-top: 30px; }
+.plan {
+  background: white;
+  border: 2px solid var(--primary-color);
+  border-radius: 8px;
+  padding: 30px 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.4s ease;
+}
+.plan ul {
+  list-style: none; /* Removes default bullets */
+  padding-left: 0;  /* Optional: removes extra indentation */
+  margin-bottom: 20px;
+}
+
+.plan:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+}
+.plan h3, .plan p.price { color: var(--primary-color); }
+.plan a {
+  display: inline-block;
+  padding: 10px 20px;
+  background: var(--primary-color);
+  color: white;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+.plan a:hover { background: var(--hover-color); }
+
+/* Forms */
+form {
+  max-width: 600px;
+  margin: 30px auto 0;
+  text-align: left;
+}
+form label { display: block; margin-bottom: 5px; font-weight: bold; color: var(--primary-color); }
+form input, form textarea {
+  width: 100%; padding: 10px; margin-bottom: 15px;
+  border: 1px solid #ddd; border-radius: 5px; font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+form input:focus, form textarea:focus { border-color: var(--primary-color); }
+form button {
+  background: var(--primary-color); color: white; padding: 12px 25px;
+  border: none; border-radius: 5px; font-size: 1rem; cursor: pointer;
+  transition: background 0.3s ease;
+}
+form button:hover { background: var(--hover-color); }
+
+/* Footer */
+footer {
+  background: var(--primary-color);
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+  transition: background 0.4s ease;
+}
+
+/* Toggle Button */
+.toggle-theme-btn {
+  position: fixed; top: 20px; right: 20px; padding: 10px 20px;
+  background: var(--primary-color); color: white;
+  border: none; border-radius: 5px; cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  transition: background 0.3s ease, transform 0.2s ease;
+  font-size: 1.2rem;
+}
+.toggle-theme-btn:hover { background: var(--hover-color); transform: scale(1.05); }
